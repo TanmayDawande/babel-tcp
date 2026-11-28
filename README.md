@@ -1,6 +1,6 @@
 # babel
 
-**[read the full technical write-up here :)](https://tanmaydawande.tech/blog/2026-09-18-babel-tcp.html)**
+**[read the full technical write-up here :)](https://tanmaydawande.github.io/blog/2026-09-18-babel-tcp.html)**
 
 ![babel demo](docs/demo.gif)
 
